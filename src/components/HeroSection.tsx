@@ -85,7 +85,7 @@ const HeroSection = () => {
             <a href="https://github.com/invaded-author" target="_blank" rel="noopener noreferrer" className="cyber-btn px-6 py-3 rounded-lg font-mono text-sm text-foreground/80 flex items-center gap-2">
               <Github size={16} /> GitHub
             </a>
-            <a href="/https://github.com/aryanresume.pdf" download className="cyber-btn px-6 py-3 rounded-lg font-mono text-sm text-foreground/80 flex items-center gap-2">
+            <a href="aryanresume.pdf" download className="cyber-btn px-6 py-3 rounded-lg font-mono text-sm text-foreground/80 flex items-center gap-2">
               <Download size={16} /> Resume
             </a>
             <button onClick={() => scrollTo("contact")} className="cyber-btn px-6 py-3 rounded-lg font-mono text-sm text-foreground/80 flex items-center gap-2">
